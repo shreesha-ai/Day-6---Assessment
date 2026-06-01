@@ -1,0 +1,10 @@
+com\day6assessment\models\Issue.class
+com\day6assessment\models\Bug.class
+com\day6assessment\dao\BugDAO.class
+com\day6assessment\App.class
+com\day6assessment\exceptions\InvalidSeverityException.class
+com\day6assessment\models\Task.class
+com\day6assessment\services\IssueService.class
+com\day6assessment\utils\DBUtil.class
+com\day6assessment\exceptions\EmptyTitleException.class
+com\day6assessment\models\User.class
